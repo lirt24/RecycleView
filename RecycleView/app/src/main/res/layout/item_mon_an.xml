@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Layout "độc đáo":
+  1. Dùng CardView bo góc, có bóng đổ.
+  2. Nền thẻ màu vàng nhạt (#FFF9C4).
+  3. Dùng RelativeLayout để đặt giá tiền ở góc phải.
+-->
+<androidx.cardview.widget.CardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="8dp"
+    app:cardCornerRadius="12dp"
+    app:cardElevation="5dp"
+    app:cardBackgroundColor="#FFFDE7"> <!-- Màu vàng nhạt cho chủ đề món ăn -->
+
+    <!-- Dùng RelativeLayout để dễ dàng căn chỉnh vị trí -->
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="16dp">
+
+        <!-- Tên Món Ăn (in đậm) -->
+        <TextView
+            android:id="@+id/tvTenMonAn"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentStart="true"
+            android:layout_toStartOf="@+id/tvGiaTien"
+            android:text="Tên Món Ăn"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="#D84315" /> <!-- Màu cam đậm -->
+
+        <!-- Mô Tả Món Ăn (in nghiêng) -->
+        <TextView
+            android:id="@+id/tvMoTa"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/tvTenMonAn"
+            android:layout_marginTop="4dp"
+            android:text="Mô tả ngắn về món ăn"
+            android:textSize="14sp"
+            android:textStyle="italic"
+            android:textColor="#4E342E" /> <!-- Màu nâu đậm -->
+
+        <!-- Giá Tiền (căn phải) -->
+        <TextView
+            android:id="@+id/tvGiaTien"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentEnd="true"
+            android:layout_centerVertical="true"
+            android:text="Giá Tiền"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="#00695C" /> <!-- Màu xanh lá -->
+
+    </RelativeLayout>
+</androidx.cardview.widget.CardView>
